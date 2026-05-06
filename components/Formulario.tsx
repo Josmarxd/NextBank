@@ -159,7 +159,7 @@ export const Formulario: React.FC<FormularioProps> = ({ datos, setDatos }) => {
           )}
         </div>
         <label htmlFor="historial" className="text-sm text-zinc-400 cursor-pointer hover:text-zinc-200 transition-colors">
-          Autorizo al Banco X la consulta de mi historial crediticio
+          Autorizo al Banco NU BRAZZINO la consulta de mi historial crediticio
         </label>
       </div>
 
